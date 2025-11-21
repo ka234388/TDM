@@ -1,0 +1,35 @@
+deactivate
+cd /home/ka234388/TDM
+rm -rf tdmvenv39
+
+pip install --upgrade pip
+
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu124
+This will install latest compatible PyTorch + all CUDA dependencies automatically.
+
+pip install transformers==4.38.0
+pip install diffusers==0.30.0
+pip install huggingface-hub==0.23.2
+pip install peft==0.10.0
+pip install accelerate==0.28.0
+
+python -c "import torch; from diffusers import StableDiffusion3Pipeline; print(' Ready!')"
+
+pip install sentencepiece
+pip install protobuf
+
+huggingface-cli login
+python code/generate_sd3_lora.py
+
+
+# Make sure you're still on the GPU node (check hostname)
+hostname  # Should show: evc7
+
+# Activate your venv
+source /home/ka234388/TDM/tdmvenv39/bin/activate
+
+# Navigate to project
+cd /home/ka234388/TDM
+
+# Run the script
+python code/generate_sd3_lora.py

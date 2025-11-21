@@ -1,0 +1,20 @@
+FID SCORE COMPARISON REPORT
+================================================================================
+
+Comparison 1: SDXL Base vs SDXL Turbo
+FID Score: 1.3
+Interpretation: Adversarial distillation quality loss
+
+Comparison 2: SDXL Base vs Token Merging
+FID Score: 1.09
+Interpretation: Runtime optimization quality impact
+
+Comparison 3: SDXL Turbo vs Token Merging
+FID Score: 1.44
+Interpretation: Quality difference between methods
+
+SUMMARY
+--------------------------------------------------------------------------------
+Best quality: SDXL Base (reference)
+Second best: Token Merging
+Third: SDXL Turbo

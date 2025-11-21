@@ -1,0 +1,70 @@
+{
+  "speed_metrics": {
+    "Model": [
+      "SDXL Base (50 steps)",
+      "SDXL Turbo (4 steps)",
+      "SDXL-Lightning (4 steps)"
+    ],
+    "Inference Steps": [
+      50,
+      4,
+      4
+    ],
+    "Avg Time (s)": [
+      16.71,
+      1.3,
+      2.51
+    ],
+    "Total Time (s)": [
+      167.11,
+      13.01,
+      25.09
+    ],
+    "Min Time (s)": [
+      16.35,
+      1.27,
+      1.26
+    ],
+    "Max Time (s)": [
+      17.14,
+      1.57,
+      13.67
+    ]
+  },
+  "fid_scores": {
+    "SDXL Base vs Turbo (4-step)": null,
+    "SDXL Base vs Lightning (4-step)": null
+  },
+  "comparison": {
+    "Model": [
+      "SDXL Base",
+      "SDXL Turbo",
+      "SDXL-Lightning"
+    ],
+    "Steps": [
+      50,
+      4,
+      4
+    ],
+    "Avg Time (s)": [
+      16.71,
+      1.3,
+      2.51
+    ],
+    "Speedup": [
+      "1.0x (Baseline)",
+      "12.9x",
+      "6.7x"
+    ],
+    "FID Score": [
+      "Reference (N/A)",
+      "N/A",
+      "N/A"
+    ],
+    "Distillation Method": [
+      "None (Baseline)",
+      "Adversarial (ADD)",
+      "TDM (Trajectory Matching)"
+    ]
+  }
+}

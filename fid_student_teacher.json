@@ -1,0 +1,7 @@
+{
+  "model_1": "SD3 Student",
+  "model_2": "SD3 Teacher",
+  "image_dir": "/home/ka234388/TDM/results/sd3_lora_outputs1",
+  "fid_score": 169.0461,
+  "interpretation": "Poor - Significant distribution differences"
+}

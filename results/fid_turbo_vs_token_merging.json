@@ -1,0 +1,12 @@
+{
+  "model_1": "SDXL Turbo",
+  "model_1_path": "/home/ka234388/TDM/results/sdxl_turbo_outputs",
+  "model_2": "SDXL with Token Merging",
+  "model_2_path": "/home/ka234388/TDM/results/sdxl_token_merging_outputs",
+  "fid_score": 256.1823,
+  "interpretation": "Poor - Significant distribution differences",
+  "analysis": {
+    "lower_fid": "Token Merging achieves quality closer to Turbo baseline",
+    "higher_fid": "Token Merging has different feature distribution from Turbo"
+  }
+}

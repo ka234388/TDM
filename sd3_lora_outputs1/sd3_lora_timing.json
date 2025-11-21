@@ -1,0 +1,28 @@
+{
+  "model": "SD3 Medium + TDM LoRA",
+  "method": "Native SD3 Scheduler (FlowMatchEulerDiscreteScheduler)",
+  "student_config": {
+    "method": "TDM LoRA (4-step distilled)",
+    "steps": 4,
+    "resolution": "1024x1024",
+    "guidance_scale": 1.0,
+    "lora_strength": 0.125
+  },
+  "teacher_config": {
+    "method": "Base SD3 Medium",
+    "steps": 28,
+    "resolution": "1024x1024",
+    "guidance_scale": 7.0,
+    "lora_strength": 0.0
+  },
+  "student_stats": {
+    "avg_time": 1.46,
+    "total_time": 14.63
+  },
+  "teacher_stats": {
+    "avg_time": 17.6,
+    "total_time": 176.03
+  },
+  "speedup": 12.04,
+  "total_images": 10
+}

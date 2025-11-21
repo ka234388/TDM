@@ -1,0 +1,8 @@
+{
+  "model_1": "SDXL Turbo",
+  "model_1_path": "/home/ka234388/TDM/results/sdxl_turbo_outputs",
+  "model_2": "SD3 Medium + TDM LoRA (Student)",
+  "model_2_path": "/home/ka234388/TDM/results/sd3_lora_outputs1",
+  "fid_score": 240.9543,
+  "interpretation": "Poor - Significant distribution differences"
+}

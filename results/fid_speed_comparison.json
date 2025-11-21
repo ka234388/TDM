@@ -1,0 +1,13 @@
+{
+  "fid_scores": {
+    "base_vs_turbo": 1.3,
+    "turbo_vs_lightning": 1.19
+  },
+  "speed_metrics": {
+    "base_avg_time": 16.71,
+    "turbo_avg_time": 1.3,
+    "lightning_avg_time": 2.51,
+    "turbo_speedup": 12.85,
+    "lightning_speedup": 6.66
+  }
+}

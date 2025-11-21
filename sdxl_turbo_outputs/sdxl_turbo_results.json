@@ -1,0 +1,62 @@
+{
+  "model": "SDXL Turbo",
+  "steps": 4,
+  "prompts": [
+    {
+      "idx": 1,
+      "time": 1.57,
+      "path": "results/sdxl_turbo_outputs/sdxl_turbo_01.png"
+    },
+    {
+      "idx": 2,
+      "time": 1.27,
+      "path": "results/sdxl_turbo_outputs/sdxl_turbo_02.png"
+    },
+    {
+      "idx": 3,
+      "time": 1.27,
+      "path": "results/sdxl_turbo_outputs/sdxl_turbo_03.png"
+    },
+    {
+      "idx": 4,
+      "time": 1.27,
+      "path": "results/sdxl_turbo_outputs/sdxl_turbo_04.png"
+    },
+    {
+      "idx": 5,
+      "time": 1.27,
+      "path": "results/sdxl_turbo_outputs/sdxl_turbo_05.png"
+    },
+    {
+      "idx": 6,
+      "time": 1.27,
+      "path": "results/sdxl_turbo_outputs/sdxl_turbo_06.png"
+    },
+    {
+      "idx": 7,
+      "time": 1.27,
+      "path": "results/sdxl_turbo_outputs/sdxl_turbo_07.png"
+    },
+    {
+      "idx": 8,
+      "time": 1.27,
+      "path": "results/sdxl_turbo_outputs/sdxl_turbo_08.png"
+    },
+    {
+      "idx": 9,
+      "time": 1.27,
+      "path": "results/sdxl_turbo_outputs/sdxl_turbo_09.png"
+    },
+    {
+      "idx": 10,
+      "time": 1.27,
+      "path": "results/sdxl_turbo_outputs/sdxl_turbo_10.png"
+    }
+  ],
+  "stats": {
+    "avg_time": 1.3,
+    "min_time": 1.27,
+    "max_time": 1.57,
+    "total_time": 13.01
+  }
+}

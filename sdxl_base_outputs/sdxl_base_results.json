@@ -1,0 +1,62 @@
+{
+  "model": "SDXL Base",
+  "steps": 50,
+  "prompts": [
+    {
+      "idx": 1,
+      "time": 17.14,
+      "path": "results/sdxl_base_outputs/sdxl_base_01.png"
+    },
+    {
+      "idx": 2,
+      "time": 16.35,
+      "path": "results/sdxl_base_outputs/sdxl_base_02.png"
+    },
+    {
+      "idx": 3,
+      "time": 16.46,
+      "path": "results/sdxl_base_outputs/sdxl_base_03.png"
+    },
+    {
+      "idx": 4,
+      "time": 16.55,
+      "path": "results/sdxl_base_outputs/sdxl_base_04.png"
+    },
+    {
+      "idx": 5,
+      "time": 16.61,
+      "path": "results/sdxl_base_outputs/sdxl_base_05.png"
+    },
+    {
+      "idx": 6,
+      "time": 16.71,
+      "path": "results/sdxl_base_outputs/sdxl_base_06.png"
+    },
+    {
+      "idx": 7,
+      "time": 16.73,
+      "path": "results/sdxl_base_outputs/sdxl_base_07.png"
+    },
+    {
+      "idx": 8,
+      "time": 16.81,
+      "path": "results/sdxl_base_outputs/sdxl_base_08.png"
+    },
+    {
+      "idx": 9,
+      "time": 16.86,
+      "path": "results/sdxl_base_outputs/sdxl_base_09.png"
+    },
+    {
+      "idx": 10,
+      "time": 16.89,
+      "path": "results/sdxl_base_outputs/sdxl_base_10.png"
+    }
+  ],
+  "stats": {
+    "avg_time": 16.71,
+    "min_time": 16.35,
+    "max_time": 17.14,
+    "total_time": 167.11
+  }
+}
